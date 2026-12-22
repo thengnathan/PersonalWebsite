@@ -34,6 +34,10 @@
     user-select: none;
     touch-action: pan-y;
     overscroll-behavior-x: contain;
+    /* Continuous (G2) corner curvature instead of the default circular
+       (G1) arc -- same "squircle" shaping Apple uses for app icons.
+       Falls back silently to normal rounded corners where unsupported. */
+    corner-shape: squircle;
   }
   #photo-deck {
     cursor: grab;

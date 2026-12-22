@@ -165,11 +165,13 @@
           <img src="images/white_coat_2x3_centered.webp" alt="Nathan in his white coat holding flowers" draggable="false" class="deck-card absolute inset-0 w-full h-full rounded-2xl sm:rounded-[1.75rem] object-cover object-center" />
           <img src="images/misty_hike_2x3_centered.webp" alt="Nathan on a misty hiking trail" draggable="false" class="deck-card absolute inset-0 w-full h-full rounded-2xl sm:rounded-[1.75rem] object-cover object-center" />
           <img src="images/ridge_2x3_centered.webp" alt="Nathan sitting on a mountain ridge" draggable="false" class="deck-card absolute inset-0 w-full h-full rounded-2xl sm:rounded-[1.75rem] object-cover object-center" />
+          <img src="images/park_walk_2x3_centered.webp" alt="Nathan smiling on a tree-lined park path" draggable="false" class="deck-card absolute inset-0 w-full h-full rounded-2xl sm:rounded-[1.75rem] object-cover object-center" />
         </div>
         <div id="photo-dots" class="flex items-center justify-center gap-2 mt-4" role="tablist" aria-label="Choose photo">
           <button type="button" class="dot" role="tab" data-index="0" aria-label="Show photo 1: white coat"></button>
           <button type="button" class="dot" role="tab" data-index="1" aria-label="Show photo 2: misty hike"></button>
           <button type="button" class="dot" role="tab" data-index="2" aria-label="Show photo 3: mountain ridge"></button>
+          <button type="button" class="dot" role="tab" data-index="3" aria-label="Show photo 4: park walk"></button>
         </div>
       </div>
     </div>
@@ -193,6 +195,7 @@
         { transform: 'translate(0px, 0px) rotate(0deg) scale(1)', opacity: 1, zIndex: 50 },
         { transform: 'translate(-10px, 6px) rotate(-6deg) scale(0.96)', opacity: 1, zIndex: 40 },
         { transform: 'translate(10px, 10px) rotate(6deg) scale(0.93)', opacity: 1, zIndex: 30 },
+        { transform: 'translate(-14px, 16px) rotate(-10deg) scale(0.9)', opacity: 0.85, zIndex: 20 },
       ];
       var order = cards.map(function (_, i) { return i; });
 
